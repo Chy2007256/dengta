@@ -1,5 +1,9 @@
 # 灯塔（Dengta）
 
+> **如果你想在 AI 这方面创造一番事业，你一定需要我这盏灯塔，来指引你前行的道路。**
+>
+> **If you want to build something of your own in AI, you need a lighthouse to guide your way.**
+
 **给你的 AI 对话加一个“防跑偏提醒器”。**
 
 它能在你学习、做项目、搞副业、写口播、做决策时，帮你：
