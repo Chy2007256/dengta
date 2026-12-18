@@ -1,0 +1,16 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "dengta",
+  "description": "聊天方向、目标与客观性守门员：学习、工作、搞钱、内容口播、生活决策或长期任务中，检查目标、进度、风险和停止条件，及时纠偏；不迎合用户，不把愿望当事实。",
+  "extensions": {
+    "com.doubao": {
+      "displayName": {
+        "zh": "灯塔"
+      },
+      "displayDescription": {
+        "zh": "当聊天目标漂移、范围膨胀、连续“继续”、把动作当结果、未验证就投入，或只差一句“你说得对”时，按六种模式亮黄灯/红灯；支持10秒快查、复盘卡、反方检查和自定义任务契约。"
+      },
+      "icon": "./com.doubao/assets/icon.png"
+    }
+  }
+}
